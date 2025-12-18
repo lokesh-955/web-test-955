@@ -1,0 +1,93 @@
+/* General Reset and Typography */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f2f6f8;   
+    margin: 0;
+    padding: 20px;
+    color: #2f3e46;             
+}
+
+.resume-container {
+    max-width: 800px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(47, 62, 70, 0.15); 
+}
+
+/* Header Section using Flexbox */
+.resume-header {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    border-bottom: 2px solid #dbe4ea; 
+    padding-bottom: 20px;
+    margin-bottom: 30px;
+}
+
+.profile-pic {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 3px solid #2a9d8f;  
+}
+
+.header-text h1 {
+    margin: 0;
+    font-size: 2.5rem;
+    color: #1f2933;              
+}
+
+/* Section Styling */
+h2 {
+    color: #2a9d8f;              
+    border-left: 5px solid #2a9d8f;
+    padding-left: 10px;
+    margin-bottom: 15px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+}
+
+ul li {
+    margin-bottom: 10px;
+    padding-left: 10px;
+    color: #3a4a5a;
+}
+
+/* Skills Layout using Flexbox */
+.skills-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skills-grid span {
+    background: #e0f2f1;        
+    color: #2a9d8f;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 0.9rem;
+    font-weight: bold;
+}
+
+/* Basic Responsiveness using Media Query */
+@media (max-width: 600px) {
+    .resume-header {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .resume-container {
+        padding: 20px;
+    }
+
+    .header-text h1 {
+        font-size: 1.8rem;
+        color: #1f2933;
+    }
+}
